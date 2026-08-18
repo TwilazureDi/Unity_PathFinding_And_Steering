@@ -1,0 +1,7 @@
+Click izquierdo para seleccionar un lider (animales grandes con banderas)
+luego de seleccionar un lider, puede usar click izquierdo para seleccionar donde moverse o atacar
+si no reacciona es porque es un nodo bloqueado o estas intentando selecionar un aliado.
+
+click derecho para borrar seleccion 
+
+- Creado por Mariangel Faro (TwilazureDi)

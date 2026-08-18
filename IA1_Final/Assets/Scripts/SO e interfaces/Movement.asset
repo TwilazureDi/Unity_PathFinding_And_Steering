@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27edfcac97fb57b4789fbecb129202ab, type: 3}
+  m_Name: Movement
+  m_EditorClassIdentifier: 
+  maxSpeed: 8
+  radius: 0.54
+  maxForce: 10.1
+  pauseDist: 1.82
+  flockLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  CohesiveWheight: 0.46
+  cohesiveradius: 0.74
+  SeparationWeight: 21.6
+  separationradius: 12.1
+  obstacleLayer:
+    serializedVersion: 2
+    m_Bits: 192
+  obstacleDist: 2.82
+  modelRadius: 0.92
+  fovRadius: 4.34
+  fovAngle: 9.6
